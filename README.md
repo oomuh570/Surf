@@ -296,6 +296,6 @@ Application runs at: `http://localhost:5173`
 
 ## The Team
 
-> Built during CalgaryHacks 2026, focused on **innovation, accessibility, and real-world impact.**
+> Built during Hack the Change 2025, focused on **innovation, accessibility, and real-world impact.**
 
 ### Team CT63-JJADO
